@@ -27,30 +27,30 @@
   <script type="text/javascript" src="../_external/promotion.heeil.com/js/common.js"></script>   
   
 	<!-- Google tag (gtag.js) -->
-	<script async="" src="../_external/www.googletagmanager.com/gtag/js.id_AW-16954085421.js">
-	</script>
-	<script>
-	  window.dataLayer = window.dataLayer || [];
-	  function gtag(){dataLayer.push(arguments);}
-	  gtag('js', new Date());
+//	<script async="" src="../_external/www.googletagmanager.com/gtag/js.id_AW-16954085421.js">
+//	</script>
+//	<script>
+//	  window.dataLayer = window.dataLayer || [];
+//	  function gtag(){dataLayer.push(arguments);}
+//	  gtag('js', new Date());
 
-	  gtag('config', 'AW-16954085421');
-	</script>
+//	  gtag('config', 'AW-16954085421');
+//	</script>
 
-	<script type="text/javascript" src="../_external/wcs.naver.net/wcslog.js"></script>
-	<script type="text/javascript"> 
-	if (window.wcs) {
-		if(!wcs_add) var wcs_add = {};
-		wcs_add['wa'] = 's_5861276dd346';      // 사이트 식별자 (=네이버공통키, na_account_id)
-		wcs.inflow();
-		wcs_do(); // PV 이벤트 전송
-	 }
-	</script>
+//	<script type="text/javascript" src="../_external/wcs.naver.net/wcslog.js"></script>
+//	<script type="text/javascript"> 
+//	if (window.wcs) {
+//		if(!wcs_add) var wcs_add = {};
+//		wcs_add['wa'] = 's_5861276dd346';      // 사이트 식별자 (=네이버공통키, na_account_id)
+//		wcs.inflow();
+//		wcs_do(); // PV 이벤트 전송
+//	 }
+//	</script>
 	
-	<script type="text/javascript" charset="UTF-8" src="../_external/t1.daumcdn.net/kas/static/kp.js"></script>
-	<script type="text/javascript">
-		  kakaoPixel('1083801692194292837').pageView('방문');
-	</script>
+//	<script type="text/javascript" charset="UTF-8" src="../_external/t1.daumcdn.net/kas/static/kp.js"></script>
+//	<script type="text/javascript">
+//		  kakaoPixel('1083801692194292837').pageView('방문');
+//	</script>
  </head>
 <body>
   <header class="site-header" id="top">
@@ -514,9 +514,9 @@
   <script src="boram1/js/main.js"></script>
   
 <form name="event_form" method="post" id="event_form">
-<input type="hidden" id="pr_no" name="pr_no" value="561">
-<input type="hidden" id="return_url" name="return_url" value="https://www.boram-onlinemall.co.kr/db_confirm/"> <!-- 반환경로 -->
-<input type="hidden" id="pi_referer" name="pi_referer" value=""> <!-- 접속경로 -->
+//<input type="hidden" id="pr_no" name="pr_no" value="561">
+<input type="hidden" id="return_url" name="return_url" value="https://www.knsarang-pjs.github.io/db_confirm/"> <!-- 반환경로 -->
+//<input type="hidden" id="pi_referer" name="pi_referer" value=""> <!-- 접속경로 -->
 <input type="hidden" id="pi_banner" name="pi_banner" value=""> <!-- 배너광고 -->
 <input type="hidden" name="pp_data1599" id="pp_data1599" value=""> <!-- 이름 -->
 <input type="hidden" name="pp_data1600" id="pp_data1600" value=""> <!-- 연락처 -->
@@ -525,40 +525,40 @@
  
   
 <!-- 접속통계 프레임 -->
-<iframe width="0" height="0" scrolling="no" id="hidden_frame" frameborder="0" style="display:none;"></iframe>
+//<iframe width="0" height="0" scrolling="no" id="hidden_frame" frameborder="0" style="display:none;"></iframe>
 <!-- 등록 자바스크립트구문 -->
-<script type="text/javascript">
+//<script type="text/javascript">
 
-	// 접속통계
-$(document).ready(function(){ 
-	var frame = document.getElementById("hidden_frame");
-	var fr_src = frame.src;
-	var pi_banner = $('#pi_banner').val(); // pi_banner 저장
-	fr_src = "https://promotion.heeil.com/static/static_proc.php?param=566";
+	// 접속/통계
+//$(document).ready(function(){ 
+//	var frame = document.getElementById("hidden_frame");
+//	var fr_src = frame.src;
+//	var pi_banner = $('#pi_banner').val(); // pi_banner 저장
+//	fr_src = "https://promotion.heeil.com/static/static_proc.php?param=566";
 
-	var ref_url = document.referrer;
+//	var ref_url = document.referrer;
 	// ref_url = document.event_form.pi_referer.value; // event_form의 pi_referer에 값을 넣는 경우에 주석해제 후 사용
 	
 	// 이미 신청된 데이터인 경우 접속통계 등록불가
-	if( ref_url.indexOf("promotion.heeil.com/event/event_proc.php") > -1 || unescape(ref_url).indexOf("promotion.heeil.com/event/event_proc.php") > -1 ){
-		return;
+//	if( ref_url.indexOf("promotion.heeil.com/event/event_proc.php") > -1 || unescape(ref_url).indexOf("promotion.heeil.com/event/event_proc.php") > -1 ){
+//		return;
 	}
 
 	// 이전접속경로가 있는경우
-	if(ref_url != ""){
-		ref_url = escape(ref_url); // 이전접속경로값을 인코딩하여 iframe src값에 추가
-		fr_src += "&check_value=" + ref_url;
-	}
+//	if(ref_url != ""){
+//		ref_url = escape(ref_url); // 이전접속경로값을 인코딩하여 iframe src값에 추가
+//		fr_src += "&check_value=" + ref_url;
+//	}
 	
 	// 배너광고 경로가 있는 경우
-	if(pi_banner != ""){
-		fr_src += "&pi_banner=" + pi_banner; // pi_banner값이 있는 경우 배너값 접속통계에 값 넘김
-	}
+//	if(pi_banner != ""){
+//		fr_src += "&pi_banner=" + pi_banner; // pi_banner값이 있는 경우 배너값 접속통계에 값 넘김
+//	}
 
 	// iframe src 값 저장, 오픈시 아래 주석을 풀어주세요.
 	// frame.src = fr_src;
 
-});
+//});
 
 
 // leadForm 유효성 검사 (main.js의 submit 핸들러 로직을 함수화, 상단/하단 폼 공용)
@@ -671,11 +671,11 @@ function e3_chkForm() {
   
   
 <!-- Smartlog -->
-<script type="text/javascript">
-	var hpt_info={'_account':'UHPT-70858', '_server': 'a70'};
-</script>
-<script language="javascript" src="../_external/cdn.smlog.co.kr/core/smart.js" charset="utf-8"></script>
-<noscript><img src="../_external/a70.smlog.co.kr/smart_bda.account_70858.php" style="display:none;width:0;height:0;" border="0"></noscript>  
+//<script type="text/javascript">
+//	var hpt_info={'_account':'UHPT-70858', '_server': 'a70'};
+//</script>
+//<script language="javascript" src="../_external/cdn.smlog.co.kr/core/smart.js" charset="utf-8"></script>
+//<noscript><img src="../_external/a70.smlog.co.kr/smart_bda.account_70858.php" style="display:none;width:0;height:0;" border="0"></noscript>  
 
 
 </body>
