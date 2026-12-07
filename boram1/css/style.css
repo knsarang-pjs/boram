@@ -536,7 +536,7 @@ button{cursor:pointer}
   object-fit: contain;
   background: #000;
 }
-.lead-form{background:#fff;padding:30px}
+.lead-form{background:#fff;padding:0px}
 .form-title{display:flex;flex-direction:column;gap:6px;margin-bottom:24px}
 .form-title strong{font-size:28px;color:#0a2c8d}
 .form-title span{font-size:14px;color:var(--muted)}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
