@@ -454,6 +454,7 @@ button{cursor:pointer}
 .consult-visual img{
 	width:100%;
 	height:100%;
+	object-fit: cover;
 }
 .consult-direct{
 	display:grid;
