@@ -258,7 +258,7 @@ button{cursor:pointer}
 .section-heading.mini h3{font-size:28px;margin:8px 0}
 
 /* 첫 번째 image-frame에만 적용 */
-#product-main > .image-frame:nth-child(2) {
+#products > .image-frame:nth-child(2) {
     position: relative;
 }
 .product-main-hotspot {
